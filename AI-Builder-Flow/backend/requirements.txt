@@ -1,0 +1,26 @@
+# Core Framework
+fastapi==0.104.1
+uvicorn
+websockets==12.0
+pydantic==2.5.0
+python-dotenv==1.0.0
+
+# Optional: Full AI Support (uncomment to enable)
+# langchain==0.1.0
+# langchain-openai==0.0.2
+# langchain-anthropic==0.0.1
+# langchain-community==0.0.10
+# openai==1.6.1
+# anthropic==0.8.1
+# ollama==0.1.6
+
+# Optional: Database Support (uncomment to enable)
+# sqlalchemy==2.0.23
+# alembic==1.13.1
+# psycopg2-binary==2.9.9
+# redis==5.0.1
+
+# Optional: Additional Features (uncomment to enable)
+# python-multipart==0.0.6
+# aiofiles==23.2.1
+# pillow==10.1.0
